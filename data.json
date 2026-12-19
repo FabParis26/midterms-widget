@@ -1,16 +1,11 @@
 {
-  "last_updated": "2026-12-18 21:49 UTC",
+  "last_updated": "2026-12-19 04:52 UTC",
   "source": "Instituts de sondages (via Wikipedia)",
   "democrats": 52.1,
   "republicans": 43.6,
   "margin": 8.5,
   "leading_party": "Démocrates",
   "history": [
-    {
-      "date": "2026-11-19",
-      "democrats": 52.1,
-      "republicans": 43.6
-    },
     {
       "date": "2026-11-20",
       "democrats": 52.1,
@@ -153,6 +148,11 @@
     },
     {
       "date": "2026-12-18",
+      "democrats": 52.1,
+      "republicans": 43.6
+    },
+    {
+      "date": "2026-12-19",
       "democrats": 52.1,
       "republicans": 43.6
     }
